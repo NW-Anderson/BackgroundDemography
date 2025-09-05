@@ -1,0 +1,15 @@
+indent = 4
+margin = 86
+
+for_in_replacement = "="
+remove_extra_newlines = true
+whitespace_in_kwargs = false
+format_docstrings = false
+conditional_to_if = true
+separate_kwargs_with_semicolon = true
+
+align_assignment = true
+align_struct_field = true
+align_conditional = true
+align_pair_arrow = true
+align_matrix = true

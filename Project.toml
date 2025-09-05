@@ -1,0 +1,13 @@
+[deps]
+ArgParse = "c7e460c6-2fb9-53a9-8c5b-16f535851c63"
+BoundaryValueDiffEq = "764a87c0-6b3e-53db-9096-fe964310641d"
+CSV = "336ed68f-0bac-5ca0-87d4-7b16caf5d00b"
+CairoMakie = "13f3f980-e62b-5c42-98c6-ff1f3baf88f0"
+DataFrames = "a93c6f00-e57d-5684-b7b6-d8193f3e46c0"
+DataInterpolations = "82cc6244-b520-54b8-b5a6-8a565e85f1d0"
+FastGaussQuadrature = "442a2c76-b920-505d-bb47-c5924d526838"
+NonlinearSolve = "8913a72c-1f9b-4ce2-8d82-65094dcecaec"
+Printf = "de0858da-6303-5e67-8744-51eddeeeb8d7"
+QuadGK = "1fd47b50-473d-5c70-9696-f719f8f3bcdc"
+SciMLBase = "0bca4576-84f4-4d90-8ffe-ffa030f20462"
+SixelTerm = "65edfddc-f399-4499-8369-a1bd38eee2ea"
